@@ -4,4 +4,4 @@ Primeiro repositório que criei no GitHub, feito pra atividade da faculdade sobr
 
 Feito com HTML.
 
-- Isaac
+- Isaac Manoel
